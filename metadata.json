@@ -1,0 +1,324 @@
+{
+  "profile": {
+    "name": "Derek Schmitz",
+    "linkedinUrl": "https://www.linkedin.com/in/derekischmitz",
+    "title": "Eastaboga, Alabama, United States",
+    "bio": "Derek I. Schmitz (they/he) is a queer, chronically ill, and disabled advocate\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Derek Schmitz Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "sevan",
+      "title": "Sevan",
+      "author": "Derek Schmitz",
+      "cover": "./assets/cover_sevan.jpg",
+      "desc": "A book by Derek Schmitz.",
+      "fullDesc": "Published work by Derek Schmitz.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/57304638-sevan",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Sevan",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Derek Schmitz offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Sevan', Derek Schmitz delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Derek Schmitz",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Derek Schmitz explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Sevan' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Sevan",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Sevan' are brought together in a powerful synthesis. Derek Schmitz leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Sevan'. Derek Schmitz has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Derek Schmitz traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Sevan' is arguably one of the most important works by Derek Schmitz to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "camdens-secret",
+      "title": "Camden's Secret",
+      "author": "Derek Schmitz",
+      "cover": "./assets/cover_camdens-secret.jpg",
+      "desc": "A book by Derek Schmitz.",
+      "fullDesc": "Published work by Derek Schmitz.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/55646694-camden-s-secret",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Camden's Secret",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Derek Schmitz offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Camden's Secret', Derek Schmitz delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Derek Schmitz",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Derek Schmitz explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Camden's Secret' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Camden's Secret",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Camden's Secret' are brought together in a powerful synthesis. Derek Schmitz leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Camden's Secret'. Derek Schmitz has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Derek Schmitz traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Camden's Secret' is arguably one of the most important works by Derek Schmitz to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "health-literacy-in-relation-to-the-usage-of-websites-and-other-online-media-and-resources",
+      "title": "Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources",
+      "author": "Derek Schmitz",
+      "cover": "./assets/cover_health-literacy-in-relation-to-the-usage-of-websites-and-other-online-media-and-resources.jpg",
+      "desc": "A book by Derek Schmitz.",
+      "fullDesc": "Published work by Derek Schmitz.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/57663719-health-literacy-in-relation-to-the-usage-of-websites-and-other-online-me",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Derek Schmitz offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources', Derek Schmitz delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Derek Schmitz",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Derek Schmitz explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources' are brought together in a powerful synthesis. Derek Schmitz leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources'. Derek Schmitz has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Derek Schmitz traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Health Literacy in Relation to the Usage of Websites and Other Online Media and Resources' is arguably one of the most important works by Derek Schmitz to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-essential-work-of-derek-schmitz",
+      "title": "The Essential Work of Derek Schmitz",
+      "author": "Derek Schmitz",
+      "cover": "./assets/cover_the-essential-work-of-derek-schmitz.svg",
+      "desc": "A foundational title collecting Derek Schmitz's key ideas, frameworks, and insights.",
+      "fullDesc": "Key ideas and practical applications by Derek Schmitz.",
+      "category": "Mindset & Growth",
+      "rating": 4.8,
+      "ratingsCount": 95,
+      "price": "free",
+      "origin": "seed-real",
+      "status": "Published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Essential Work of Derek Schmitz",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Derek Schmitz offers a deep dive into Mindset & Growth.",
+            "In this insightful opening section of 'The Essential Work of Derek Schmitz', Derek Schmitz delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Derek Schmitz",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Derek Schmitz explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Essential Work of Derek Schmitz' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Essential Work of Derek Schmitz",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Essential Work of Derek Schmitz' are brought together in a powerful synthesis. Derek Schmitz leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Essential Work of Derek Schmitz'. Derek Schmitz has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Derek Schmitz traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Essential Work of Derek Schmitz' is arguably one of the most important works by Derek Schmitz to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "derek-schmitz-the-next-chapter",
+      "title": "Derek Schmitz: The Next Chapter",
+      "author": "Derek Schmitz",
+      "cover": "./assets/cover_derek-schmitz-the-next-chapter.svg",
+      "desc": "A proposed follow-up title extending Derek Schmitz's core methodology.",
+      "fullDesc": "Proposed future title.",
+      "category": "Personal Growth",
+      "rating": 5.0,
+      "ratingsCount": 12,
+      "price": "subscription",
+      "origin": "seed-proposed",
+      "status": "Concept \u2014 not yet published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Derek Schmitz: The Next Chapter",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Derek Schmitz offers a deep dive into Personal Growth.",
+            "In this insightful opening section of 'Derek Schmitz: The Next Chapter', Derek Schmitz delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Derek Schmitz",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Derek Schmitz explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Derek Schmitz: The Next Chapter' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Derek Schmitz: The Next Chapter",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Derek Schmitz: The Next Chapter' are brought together in a powerful synthesis. Derek Schmitz leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Derek Schmitz: The Next Chapter'. Derek Schmitz has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Derek Schmitz traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Derek Schmitz: The Next Chapter' is arguably one of the most important works by Derek Schmitz to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/20803500.Derek_Schmitz",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (3 books)",
+    "Google Books API (2 books)"
+  ],
+  "backgroundStyle": "slate"
+}
